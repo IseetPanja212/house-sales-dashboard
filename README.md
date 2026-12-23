@@ -14,7 +14,11 @@ A one-page Tableau dashboard about house sales in King County, Washington, the a
 
 ## Open it
 
-1. Download [`KingCountydashboard.twb`](KingCountydashboard.twb).
-2. Open it in Tableau Desktop or Tableau Public.
+1. Download [`King_County_House_Sales.twbx`](King_County_House_Sales.twbx).
+2. Open it in Tableau Desktop or [Tableau Public](https://public.tableau.com/), which is free.
 
-The workbook holds the design, not the data. Tableau will ask for a spreadsheet called `HouseData.xlsx`, which isn't in this repo yet. It needs these columns: id, date, price, bedrooms, bathrooms, sqft living, sqft lot, floors, waterfront, view, condition, grade, year built, zipcode, latitude and longitude.
+The data travels inside the file, so there's nothing else to set up.
+
+## The data
+
+21,060 home sales from May 2014 to May 2015, in [`data/HouseData.xlsx`](data/HouseData.xlsx). Each row is one sale, with its price, size, condition, view, year built and location.
