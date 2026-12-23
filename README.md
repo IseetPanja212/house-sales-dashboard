@@ -1,6 +1,6 @@
 # King County house sales
 
-A one-page Tableau dashboard about house sales in King County, Washington, the area around Seattle. It shows where the expensive homes are, how prices moved each day and how much the view and condition matter.
+A one-page Tableau dashboard about house sales in King County, Washington, the area around Seattle. It shows where the expensive homes are, how the average price moved each day and which kinds of homes sold.
 
 ![The house sales dashboard for February 2015](images/dashboard.png)
 
@@ -8,7 +8,7 @@ A one-page Tableau dashboard about house sales in King County, Washington, the a
 
 - **Pick a month, then a day** on the calendar. The rest of the page follows.
 - **See prices on a map** of the county.
-- **Compare view and condition** in the heatmap.
+- **Compare total sales** by view and condition in the heatmap.
 - **Narrow it down** by year built, living area, lot size and number of bedrooms.
 - **See the spread** of prices, bathrooms and bedrooms.
 
